@@ -1,0 +1,32 @@
+fetch("http://192.168.0.1/web/v1/setting/system/tr069/config", {
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "accept-language": "cs-CZ,cs;q=0.9",
+    "authorization": "Bearer PASTEHERE",
+    "cache-control": "no-cache",
+    "content-type": "application/json;charset=UTF-8",
+    "pragma": "no-cache"
+  },
+  "referrer": "http://192.168.0.1/",
+  "body": "{\"TR069ServiceEnable\":\"Disable\",\"ACSURL\":\"localhost\",\"ACSUsername\":\"pissoff\",\"ACSPassword\":\"temu5g\",\"PeriodicInformEnable\":\"Disable\",\"PeriodicInformInterval\":900,\"PeriodicInformTime\":\"2026-01-01T00:00:00Z\",\"ConnectionRequestUsername\":\"stoptrying\",\"ConnectionRequestPassword\":\"topatch\",\"ConnectionRequestPort\":7547}",
+  "method": "POST",
+  "mode": "cors",
+  "credentials": "include"
+});
+
+
+fetch("http://192.168.0.1/web/v1/setting/system/devicemanagement/config", {
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "accept-language": "cs-CZ,cs;q=0.9",
+    "authorization": "Bearer PASTEHERE",
+    "cache-control": "no-cache",
+    "content-type": "application/json;charset=UTF-8",
+    "pragma": "no-cache"
+  },
+  "referrer": "http://192.168.0.1/",
+  "body": "{\"TelnetServiceEnable\":\"Disable\",\"SSHServiceEnable\":\"Enable\",\"AccessControl\":\"UnrestrictedAccess\",\"HttpsFromWANEnable\":\"Disable\",\"HttpsPortFromWAN\":\"443\",\"HttpFromWANEnable\":\"Enable\",\"HttpPortFromWAN\":\"80\",\"RemoteIpAddressPoolStart\":\"\",\"RemoteIpAddressPoolEnd\":\"\",\"PingFromWANEnable\":\"Enable\",\"SSHFromWANEnable\":\"Enable\"}",
+  "method": "POST",
+  "mode": "cors",
+  "credentials": "include"
+});
