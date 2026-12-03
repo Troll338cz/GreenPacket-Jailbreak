@@ -10,10 +10,10 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 | Free Market      | superadmin | admin |
 | O2.CZ      | admin      |   admin   |
 | O2.CZ      | superadmin      |   BCTO=O2! [^first]  |
-| SIOL | admin      |   Gp3FeMSQ5sj68kDx [^second] |
-| SIOL | superadmin      |   usVAQgDzv9qGXeJM [^second] |
-| Telekom Slovenije | admin      |   admin [^second] |
-| Telekom Slovenije | superadmin      |   TS@dministrator1234 [^second] |
+| SIOL | admin      |   Gp3FeMSQ5sj68kDx  |
+| SIOL | superadmin      |   usVAQgDzv9qGXeJM |
+| Telekom Slovenije | admin      |   admin |
+| Telekom Slovenije | superadmin      |   TS@dministrator1234 |
 | Yes 5G            | user            | YES@```Uppercase MAC last 3 octets``` |
 | Yes 5G            | administrator   | YTLC@```Device SN```! |
 
@@ -35,10 +35,11 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 | Version       | Link       |
 | ------------- |:-------------:|
 | 912.001.604.10 (Stable 19.08.2025) | [Download][912001604010] |
-| 112.00100.103.008 (Old Stable 18.10.2024) [^third] | [Download][11200100103008] |
+| 112.00100.103.008 (Old Stable 18.10.2024) | [Download][11200100103008] |
 | 112.00100.103.008 Test 0 | [Download][testbuild] |
 | 112.00100.103.008 Test 1 | [Download][testbuild_v1] |
 | 112.00100.103.008 (Test 2 SSH) | [Download][testbuild_v2] |
+| 912.001.604.150 (Unlocked) | [Download][testbuild_kyslik_rc1] |
 | All Other Firmware | [Download][fwrepo] |
 
 [^third]: Testing done, stable 2+ months!
@@ -48,7 +49,8 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 [testbuild]: https://mega.nz/file/kR0EgT5T#ki17jTT8YHWLZr6VwpTWgtqKp0Z9-8Hl9frrBmwuEfM
 [testbuild_v1]: https://mega.nz/file/QAM1gTKC#vUM0h5xwGgjWGrefpqt3DM0L5ztcZwfT-WEWHYdphk8
 [testbuild_v2]: https://mega.nz/file/oRl3BZZa#idcjBzMBzZogjk7ZI2LISmoDMi4z4l5-DEFcXk9GLcQ
-[fwrepo]: https://mega.nz/folder/ZMMhHRjJ#jSI6OA3q-utCx73_juuIzw
+[testbuild_kyslik_rc1]: https://mega.nz/file/9ddEVChb#lskdiu_DbZ7iXEerYIey9k5AZBKGnZgWmQFXP1Fbx3s
+[fwrepo]: https://mega.nz/file/VYsjXDqa#SGrCKZKTf61nzsgvq4avEucAAzYZMeVY4qGC_72l-e0
 
 
 # 🛠️ Disassembly Guide + USB Diagnostic Port
