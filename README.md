@@ -49,7 +49,7 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 [testbuild]: https://mega.nz/file/kR0EgT5T#ki17jTT8YHWLZr6VwpTWgtqKp0Z9-8Hl9frrBmwuEfM
 [testbuild_v1]: https://mega.nz/file/QAM1gTKC#vUM0h5xwGgjWGrefpqt3DM0L5ztcZwfT-WEWHYdphk8
 [testbuild_v2]: https://mega.nz/file/oRl3BZZa#idcjBzMBzZogjk7ZI2LISmoDMi4z4l5-DEFcXk9GLcQ
-[testbuild_kyslik_rc1]: https://mega.nz/file/9ddEVChb#lskdiu_DbZ7iXEerYIey9k5AZBKGnZgWmQFXP1Fbx3s
+[testbuild_kyslik_rc1]: https://mega.nz/file/VYsjXDqa#SGrCKZKTf61nzsgvq4avEucAAzYZMeVY4qGC_72l-e0
 [fwrepo]: https://mega.nz/file/VYsjXDqa#SGrCKZKTf61nzsgvq4avEucAAzYZMeVY4qGC_72l-e0
 
 
@@ -61,6 +61,6 @@ You can disassembly the unit to access micro USB Diagnostic Port.
 # TODO
 - Detailed documentation of backup file format.
 - Automate unlocking root user password with Command shell. [For now here...](https://gist.github.com/L4ky/1a068af8d9e2af3ae5efc3cad8c2a96b#get-root-access)
-- Automate export/patch/import of backup.
+- Automate export/patch/import of backup. - 1/4 Decrypt done
 - Try to fix superadmin password not changing reliably (webserver limitation).
 - Find all carriers using supported hardware and their respective credentials/firmware.
