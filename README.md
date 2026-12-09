@@ -25,8 +25,10 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 | ------------- |:-------------:|
 | 912.001.604.002 | Telekom Slovenije |
 | 912.001.604.145 | O2.cz      |
+| 912.001.604.150 | O2.cz [Decrypt backup](./decrypt_config.md)    |
 | 912.001.604.057 | WINDTRE     |
 | 912.001.604.010 | WINDTRE     |
+
 
 # New firmware install
 > [!IMPORTANT]
@@ -39,7 +41,7 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 | 112.00100.103.008 Test 0 | [Download][testbuild] |
 | 112.00100.103.008 Test 1 | [Download][testbuild_v1] |
 | 112.00100.103.008 (Test 2 SSH) | [Download][testbuild_v2] |
-| 912.001.604.150 (Unlocked) | [Download][testbuild_kyslik_rc1] |
+| 912.001.604.150 (Unlocked SSH and superadmin) | [Download][testbuild_kyslik_rc1] |
 | All Other Firmware | [Download][fwrepo] |
 
 [^third]: Testing done, stable 2+ months!
@@ -54,7 +56,7 @@ Theoretically all of Greenpacket devices (D5H, D2U, ...) that have been develope
 
 
 # 🛠️ Disassembly Guide + USB Diagnostic Port
-You can disassembly the unit to access micro USB Diagnostic Port.
+You can disassemble the unit to access micro USB Diagnostic Port.
 
 [Diassembly guide](Disassembly.md)
 
